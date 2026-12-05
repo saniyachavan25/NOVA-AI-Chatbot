@@ -3,7 +3,7 @@ import { useState, useEffect, useRef } from 'react'
 import { io } from 'socket.io-client'
 import './App.css'
 
-const API_URL = 'https://nova-ai-chatbot-25c0.onrender.com'
+const API_URL = 'https://nova-ai-backend-test.onrender.com'
 // Current time
 const getCurrentTime = () =>
   new Date().toLocaleTimeString('en-IN', {
